@@ -7,7 +7,7 @@ I build and test AI that runs on hardware you own. Based near Nürnberg, Germany
 - **[local-llm-coding-gate](https://github.com/purpleleaf-studios/local-llm-coding-gate)**: can a local model be
   trusted to write code on its own? The model works inside a real coding agent and is graded by hidden tests it never
   saw. You can [add your own model's result](https://github.com/purpleleaf-studios/local-llm-coding-gate/blob/main/CONTRIBUTING.md).
-- **[nod-local-llm-test](https://github.com/Nipoon-Kalam/nod-local-llm-test)**: a test log of n8n's Nod agent on a
+- **[nod-local-llm-test](https://github.com/bikkuk/nod-local-llm-test)**: a test log of n8n's Nod agent on a
   local model. The numbers were right and the conclusion was backwards.
 
 ### In private development
