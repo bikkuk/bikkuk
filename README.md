@@ -12,7 +12,7 @@ I build and test AI that runs on hardware you own. Based near Nürnberg, Germany
 
 ### In private development
 
-- **LocalKI**: a document assistant for German tax offices that runs entirely on the office's own computer.
+- **[LocalKI](https://github.com/bikkuk/localki)** (code is public): a document assistant for German tax offices that runs entirely on the office's own computer.
 - **AgentStudio**: a desktop app that takes a film from script to finished shots using local models and ComfyUI.
 
 ### Writing and work
